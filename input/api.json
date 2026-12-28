@@ -1,0 +1,30 @@
+{
+  "request": {
+    "revision": 2,
+    "role": "光效设计",
+    "medium": "装置",
+    "search": ""
+  },
+  "success": {
+    "revision": 2,
+    "ids": [
+      "L01",
+      "L05"
+    ]
+  },
+  "stale": {
+    "revision": 1,
+    "ids": [
+      "L01",
+      "L02",
+      "L03",
+      "L04",
+      "L05",
+      "L06"
+    ]
+  },
+  "failure": {
+    "revision": 3,
+    "error": "request"
+  }
+}

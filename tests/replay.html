@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>__NAME__ · 逐步复验</title><link rel="icon" href="data:,">
+<style>body{font:15px/1.5 system-ui;margin:3% auto;width:93%;max-width:1300px;background:#f4f5f6;color:#1b2740}button,select,input{font:inherit;padding:8px;max-width:100%;box-sizing:border-box;margin:4px}button{background:#21468b;color:white;border:0;border-radius:5px;cursor:pointer}section{display:grid;grid-template-columns:1fr 1fr;gap:15px}iframe{width:100%;height:620px;border:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:14px}section div{min-width:0}@media(max-width:760px){section{display:block}}</style>
+<h1>__NAME__ / 事件复盘</h1><p>按编号对照独立判据。导入用于重放相同业务流程的 JSON 操作表，记录形如 [动作, 参数]。改错按钮只替换校验器第 2 步的队列判据。</p>
+<button id="base">基准 6 步</button><button id="all">完整样本</button><button id="negative">改错判据</button><input type="file" accept=".json" aria-label="导入事件" id="file"><p role="status" id="msg">读取样本中</p>
+<section><div><select id="jump" aria-label="查看步骤"></select><pre id="report"></pre></div><iframe title="操作现场" src="../reference/?check=1"></iframe></section>
+<script>
+const $=id=>document.getElementById(id),view=document.querySelector('iframe');
+let input,target,app;
+function select(){
+ const j=Number($('jump').value);if(!Number.isInteger(j)||!window.report)return;
+ app.reset();for(const row of window.report.rows.slice(0,j+1))app.act(...row.input);
+ $('report').textContent=JSON.stringify(window.report.rows[j],null,2)
+}
+function run(seq,fault=false){
+ if(!Array.isArray(seq)||!seq.length||seq.length>150||seq.some(row=>!Array.isArray(row)||typeof row[0]!=='string'))throw Error('events 需为 1 至 150 组操作');
+ const checks=structuredClone(target);if(fault)checks[1].queue=[];
+ app.reset();let first=null;const rows=[];
+ for(const [j,row] of seq.entries()){
+  const actual=app.act(...row),want=checks[j]||{},diff={};
+  for(const [k,v] of Object.entries(want))if(JSON.stringify(actual[k])!==JSON.stringify(v)){diff[k]={expected:v,actual:actual[k]};if(!first)first={step:j+1,field:k}}
+  rows.push({step:j+1,input:row,changed:app.log().at(-1).changed,want,actual,diff})
+ }
+ if(!first&&seq.length!==checks.length&&seq.length!==6)first={step:Math.min(seq.length,checks.length)+1,field:'length'};
+ window.report={first,rows};$('jump').replaceChildren(...rows.map((r,j)=>new Option('#'+r.step+' '+r.input[0]+' '+Object.keys(r.diff).join(' '),j)));
+ $('jump').selectedIndex=Math.min(rows.length-1,(first?.step||rows.length)-1);
+ $('msg').textContent=first?'首次差异 · 第 '+first.step+' 步 / '+first.field:'通过 · '+rows.length+' 步，零差异';select();return window.report
+}
+window.addEventListener('load',async()=>{
+ [input,target]=await Promise.all(['../input/events.json','expected.json'].map(u=>fetch(u).then(r=>r.json())));
+ while(!view.contentWindow.studio)await new Promise(r=>setTimeout(r,25));app=view.contentWindow.studio;
+ $('base').onclick=()=>run(input.slice(0,6));$('all').onclick=()=>run(input);$('negative').onclick=()=>run(input,true);$('jump').onchange=select;
+ $('file').onchange=async e=>{try{run(JSON.parse(await e.target.files[0].text()))}catch(x){$('msg').textContent='events 文件错误 · '+x.message}finally{e.target.value=''}};
+ run(input)
+})
+</script></html>

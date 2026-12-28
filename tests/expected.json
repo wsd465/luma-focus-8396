@@ -1,0 +1,55 @@
+[
+  {
+    "queue": [
+      "L01"
+    ]
+  },
+  {
+    "queue": [
+      "L01",
+      "L02"
+    ]
+  },
+  {
+    "queue": [
+      "L01",
+      "L02",
+      "L03"
+    ]
+  },
+  {
+    "queue": [
+      "L01",
+      "L03"
+    ]
+  },
+  {
+    "queue": [
+      "L01",
+      "L03"
+    ]
+  },
+  {
+    "error": "id",
+    "queue": [
+      "L01",
+      "L03"
+    ]
+  },
+  {
+    "depth": 1,
+    "focus": "closeDetail"
+  },
+  {
+    "depth": 2,
+    "focus": "closeZoom"
+  },
+  {
+    "depth": 1,
+    "focus": "zoom"
+  },
+  {
+    "depth": 0,
+    "focus": "detail-L01"
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "name": "光场",
+  "mark": "LUMA / 06",
+  "author": "沈澈 · 媒体艺术",
+  "headline": "光与声音的六次相遇",
+  "tool": "键盘导览",
+  "theme": "luma",
+  "projects": [
+    {
+      "id": "L01",
+      "name": "相位",
+      "en": "PHASE",
+      "role": "光效设计",
+      "medium": "装置",
+      "year": 2025,
+      "description": "环形光纤上的相位在缓慢移动中交错。",
+      "image": "images/L01.svg"
+    },
+    {
+      "id": "L02",
+      "name": "燃点",
+      "en": "FLARE",
+      "role": "创意编程",
+      "medium": "装置",
+      "year": 2025,
+      "description": "把拍手声转成一组向舞台两侧展开的波形。",
+      "image": "images/L02.svg"
+    },
+    {
+      "id": "L03",
+      "name": "间隙",
+      "en": "VOID",
+      "role": "光效设计",
+      "medium": "现场",
+      "year": 2024,
+      "description": "观众穿行时，发光的方框依次扭转。",
+      "image": "images/L03.svg"
+    },
+    {
+      "id": "L04",
+      "name": "潮汐",
+      "en": "TIDE",
+      "role": "创意编程",
+      "medium": "现场",
+      "year": 2024,
+      "description": "让起落的潮位决定椭圆的倾斜角。",
+      "image": "images/L04.svg"
+    },
+    {
+      "id": "L05",
+      "name": "余温",
+      "en": "EMBER",
+      "role": "光效设计",
+      "medium": "装置",
+      "year": 2023,
+      "description": "同一段呼吸在两面幕布之间留下橙色余温。",
+      "image": "images/L05.svg"
+    },
+    {
+      "id": "L06",
+      "name": "方舟",
+      "en": "ARK",
+      "role": "创意编程",
+      "medium": "装置",
+      "year": 2023,
+      "description": "拆开盒子的六个平面，让空间显出旋转的轨迹。",
+      "image": "images/L06.svg"
+    }
+  ]
+}

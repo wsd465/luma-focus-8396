@@ -1,0 +1,27 @@
+﻿编号,类型,输入与操作,达标条件（任一偏差记否）,实测,证据,通过
+V1,视觉,全新打开目录，比较两种宽度,深色展厅、紫色焦点、双列宽幅光绘。详情与大图分层，焦点必须有明确轮廓。无水平溢出,1366 与 390 视口均可浏览，窄屏单列，导航可关闭,input/design.svg、evidence/gallery-1366.png、evidence/gallery-390.png,是
+F1,功能,组合首项职责与媒介，随后发出快慢请求,只显示 L01、L05，旧响应作废,组合命中两件，先发的慢响应返回 false,evidence/results.json / stale、tests/verify.cjs,是
+F2,功能,上移第二件再移回，播放下一件并导出,L03、L01 再回到 L01、L03，播放与导出同步,两次换序、播放和导出断言均通过,evidence/run.log,是
+F3,功能,进入工具页后后退、前进、刷新,路由与序列不丢失,两端均恢复至工具页和两件队列,evidence/run.log,是
+F4,功能,在键盘导览中用 Enter 展开说明。返回作品，用 Tab 聚焦相位，Enter 进入详情，Tab 到放大按钮，再按 Enter。连续按两次 Esc，先回到放大按钮，再回到相位封面。打开对话框时焦点不得逃出当前层。键盘选择作品后以状态区播报件数。,两次 Esc，依次返回放大按钮与作品,双尺寸页面操作与逐步判据均通过,evidence/feature-1366.png、evidence/feature-390.png、tests/verify.cjs,是
+F5,功能,跳至首条日志，完整操作表导入两次，再触发负控,两次状态和变更字段一致，改错命中第 2 步 queue,两端重复导入一致，首次差异 2.queue,evidence/results.json、evidence/run.log,是
+F2.1366.1,定量,"[""add"",""L01""]","{""queue"":[""L01""]}","{""queue"":[""L01""]}",evidence/results.json → 1366.full.rows[0],是
+F2.1366.2,定量,"[""add"",""L02""]","{""queue"":[""L01"",""L02""]}","{""queue"":[""L01"",""L02""]}",evidence/results.json → 1366.full.rows[1],是
+F2.1366.3,定量,"[""add"",""L03""]","{""queue"":[""L01"",""L02"",""L03""]}","{""queue"":[""L01"",""L02"",""L03""]}",evidence/results.json → 1366.full.rows[2],是
+F2.1366.4,定量,"[""remove"",""L02""]","{""queue"":[""L01"",""L03""]}","{""queue"":[""L01"",""L03""]}",evidence/results.json → 1366.full.rows[3],是
+F2.1366.5,定量,"[""add"",""L01""]","{""queue"":[""L01"",""L03""]}","{""queue"":[""L01"",""L03""]}",evidence/results.json → 1366.full.rows[4],是
+F2.1366.6,定量,"[""add"",""X00""]","{""error"":""id"",""queue"":[""L01"",""L03""]}","{""error"":""id"",""queue"":[""L01"",""L03""]}",evidence/results.json → 1366.full.rows[5],是
+F4.1366.7,定量,"[""detail"",""L01""]","{""depth"":1,""focus"":""closeDetail""}","{""depth"":1,""focus"":""closeDetail""}",evidence/results.json → 1366.full.rows[6],是
+F4.1366.8,定量,"[""zoom""]","{""depth"":2,""focus"":""closeZoom""}","{""depth"":2,""focus"":""closeZoom""}",evidence/results.json → 1366.full.rows[7],是
+F4.1366.9,定量,"[""escape""]","{""depth"":1,""focus"":""zoom""}","{""depth"":1,""focus"":""zoom""}",evidence/results.json → 1366.full.rows[8],是
+F4.1366.10,定量,"[""escape""]","{""depth"":0,""focus"":""detail-L01""}","{""depth"":0,""focus"":""detail-L01""}",evidence/results.json → 1366.full.rows[9],是
+F2.390.1,定量,"[""add"",""L01""]","{""queue"":[""L01""]}","{""queue"":[""L01""]}",evidence/results.json → 390.full.rows[0],是
+F2.390.2,定量,"[""add"",""L02""]","{""queue"":[""L01"",""L02""]}","{""queue"":[""L01"",""L02""]}",evidence/results.json → 390.full.rows[1],是
+F2.390.3,定量,"[""add"",""L03""]","{""queue"":[""L01"",""L02"",""L03""]}","{""queue"":[""L01"",""L02"",""L03""]}",evidence/results.json → 390.full.rows[2],是
+F2.390.4,定量,"[""remove"",""L02""]","{""queue"":[""L01"",""L03""]}","{""queue"":[""L01"",""L03""]}",evidence/results.json → 390.full.rows[3],是
+F2.390.5,定量,"[""add"",""L01""]","{""queue"":[""L01"",""L03""]}","{""queue"":[""L01"",""L03""]}",evidence/results.json → 390.full.rows[4],是
+F2.390.6,定量,"[""add"",""X00""]","{""error"":""id"",""queue"":[""L01"",""L03""]}","{""error"":""id"",""queue"":[""L01"",""L03""]}",evidence/results.json → 390.full.rows[5],是
+F4.390.7,定量,"[""detail"",""L01""]","{""depth"":1,""focus"":""closeDetail""}","{""depth"":1,""focus"":""closeDetail""}",evidence/results.json → 390.full.rows[6],是
+F4.390.8,定量,"[""zoom""]","{""depth"":2,""focus"":""closeZoom""}","{""depth"":2,""focus"":""closeZoom""}",evidence/results.json → 390.full.rows[7],是
+F4.390.9,定量,"[""escape""]","{""depth"":1,""focus"":""zoom""}","{""depth"":1,""focus"":""zoom""}",evidence/results.json → 390.full.rows[8],是
+F4.390.10,定量,"[""escape""]","{""depth"":0,""focus"":""detail-L01""}","{""depth"":0,""focus"":""detail-L01""}",evidence/results.json → 390.full.rows[9],是

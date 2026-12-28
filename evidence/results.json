@@ -1,0 +1,902 @@
+{
+  "390": {
+    "full": {
+      "first": null,
+      "rows": [
+        {
+          "step": 1,
+          "input": [
+            "add",
+            "L01"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "L01"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "L01"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 2,
+          "input": [
+            "add",
+            "L02"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "L01",
+              "L02"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "L01",
+              "L02"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 3,
+          "input": [
+            "add",
+            "L03"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "L01",
+              "L02",
+              "L03"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "L01",
+              "L02",
+              "L03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 4,
+          "input": [
+            "remove",
+            "L02"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "L01",
+              "L03"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "L01",
+              "L03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 5,
+          "input": [
+            "add",
+            "L01"
+          ],
+          "changed": [],
+          "want": {
+            "queue": [
+              "L01",
+              "L03"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "L01",
+              "L03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 6,
+          "input": [
+            "add",
+            "X00"
+          ],
+          "changed": [
+            "error"
+          ],
+          "want": {
+            "error": "id",
+            "queue": [
+              "L01",
+              "L03"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "L01",
+              "L03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "id",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 7,
+          "input": [
+            "detail",
+            "L01"
+          ],
+          "changed": [
+            "active",
+            "error",
+            "depth",
+            "focus"
+          ],
+          "want": {
+            "depth": 1,
+            "focus": "closeDetail"
+          },
+          "actual": {
+            "active": "L01",
+            "queue": [
+              "L01",
+              "L03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 1,
+            "focus": "closeDetail"
+          },
+          "diff": {}
+        },
+        {
+          "step": 8,
+          "input": [
+            "zoom"
+          ],
+          "changed": [
+            "depth",
+            "focus"
+          ],
+          "want": {
+            "depth": 2,
+            "focus": "closeZoom"
+          },
+          "actual": {
+            "active": "L01",
+            "queue": [
+              "L01",
+              "L03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 2,
+            "focus": "closeZoom"
+          },
+          "diff": {}
+        },
+        {
+          "step": 9,
+          "input": [
+            "escape"
+          ],
+          "changed": [
+            "depth",
+            "focus"
+          ],
+          "want": {
+            "depth": 1,
+            "focus": "zoom"
+          },
+          "actual": {
+            "active": "L01",
+            "queue": [
+              "L01",
+              "L03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 1,
+            "focus": "zoom"
+          },
+          "diff": {}
+        },
+        {
+          "step": 10,
+          "input": [
+            "escape"
+          ],
+          "changed": [
+            "active",
+            "depth",
+            "focus"
+          ],
+          "want": {
+            "depth": 0,
+            "focus": "detail-L01"
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "L01",
+              "L03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": "detail-L01"
+          },
+          "diff": {}
+        }
+      ]
+    },
+    "negative": {
+      "step": 2,
+      "field": "queue"
+    },
+    "stale": [
+      false,
+      true
+    ]
+  },
+  "1366": {
+    "full": {
+      "first": null,
+      "rows": [
+        {
+          "step": 1,
+          "input": [
+            "add",
+            "L01"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "L01"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "L01"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 2,
+          "input": [
+            "add",
+            "L02"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "L01",
+              "L02"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "L01",
+              "L02"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 3,
+          "input": [
+            "add",
+            "L03"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "L01",
+              "L02",
+              "L03"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "L01",
+              "L02",
+              "L03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 4,
+          "input": [
+            "remove",
+            "L02"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "L01",
+              "L03"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "L01",
+              "L03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 5,
+          "input": [
+            "add",
+            "L01"
+          ],
+          "changed": [],
+          "want": {
+            "queue": [
+              "L01",
+              "L03"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "L01",
+              "L03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 6,
+          "input": [
+            "add",
+            "X00"
+          ],
+          "changed": [
+            "error"
+          ],
+          "want": {
+            "error": "id",
+            "queue": [
+              "L01",
+              "L03"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "L01",
+              "L03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "id",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 7,
+          "input": [
+            "detail",
+            "L01"
+          ],
+          "changed": [
+            "active",
+            "error",
+            "depth",
+            "focus"
+          ],
+          "want": {
+            "depth": 1,
+            "focus": "closeDetail"
+          },
+          "actual": {
+            "active": "L01",
+            "queue": [
+              "L01",
+              "L03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 1,
+            "focus": "closeDetail"
+          },
+          "diff": {}
+        },
+        {
+          "step": 8,
+          "input": [
+            "zoom"
+          ],
+          "changed": [
+            "depth",
+            "focus"
+          ],
+          "want": {
+            "depth": 2,
+            "focus": "closeZoom"
+          },
+          "actual": {
+            "active": "L01",
+            "queue": [
+              "L01",
+              "L03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 2,
+            "focus": "closeZoom"
+          },
+          "diff": {}
+        },
+        {
+          "step": 9,
+          "input": [
+            "escape"
+          ],
+          "changed": [
+            "depth",
+            "focus"
+          ],
+          "want": {
+            "depth": 1,
+            "focus": "zoom"
+          },
+          "actual": {
+            "active": "L01",
+            "queue": [
+              "L01",
+              "L03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 1,
+            "focus": "zoom"
+          },
+          "diff": {}
+        },
+        {
+          "step": 10,
+          "input": [
+            "escape"
+          ],
+          "changed": [
+            "active",
+            "depth",
+            "focus"
+          ],
+          "want": {
+            "depth": 0,
+            "focus": "detail-L01"
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "L01",
+              "L03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "L01",
+              "L02",
+              "L03",
+              "L04",
+              "L05",
+              "L06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": "detail-L01"
+          },
+          "diff": {}
+        }
+      ]
+    },
+    "negative": {
+      "step": 2,
+      "field": "queue"
+    },
+    "stale": [
+      false,
+      true
+    ]
+  }
+}

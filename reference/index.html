@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>光场 · 作品集</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<body class="luma">
+<a class="skip" href="#main">跳到作品</a>
+<header><a class="brand" href="#gallery"><i></i>光场</a><span id="mark"></span><button id="menu" aria-expanded="false" aria-controls="nav">菜单</button><nav id="nav">
+<a href="#gallery">作品</a><a href="#queue" id="line">展示序列</a><a href="#tool" id="toolLink"></a><a href="#log">复盘</a></nav></header>
+<main id="main" tabindex="-1">
+<section id="gallery"><div class="hero"><div><small id="author"></small><h1 id="headline"></h1></div><span class="year">2023 — 2025</span></div>
+<div id="filters"><label>职责<select id="role"><option value="">全部职责</option></select></label><label>媒介<select id="medium"><option value="">全部媒介</option></select></label><label>搜索<input id="search" type="search" placeholder="作品名或编号" maxlength="55"></label><button id="reset">清除筛选</button><output id="count"></output></div>
+<div id="extra"></div><div id="cards"></div></section>
+<section id="queue" hidden><small>SEQUENCE</small><h2>展示序列</h2><div id="list"></div><div class="tools"><button id="present">播放作品</button><button id="export">导出序列</button><button id="clear">清空序列</button></div></section>
+<section id="tool" hidden><small>STUDIO</small><h2 id="toolTitle"></h2><div id="feature"></div></section>
+<section id="log" hidden><small>ACTIVITY</small><h2>操作复盘</h2><p>选择事件编号，查看当时的队列和变化字段。对照样本可在 <a href="../tests/replay.html">复验页</a> 重放。</p><div class="tools"><select id="jump" aria-label="事件编号"></select><button id="journal">导出操作</button></div><pre id="event"></pre></section>
+</main><footer><span id="signature"></span><a href="#gallery">返回作品 ↑</a></footer>
+<div role="status" aria-live="polite" id="status"></div>
+<dialog id="detail"><button id="closeDetail">关闭 ×</button><div id="detailBody"></div><button id="zoom">放大作品 ↗</button><button id="next">下一件 →</button></dialog>
+<dialog id="light"><button id="closeZoom">返回详情 ×</button><div id="big"></div></dialog>
+<script src="app.js"></script></body></html>

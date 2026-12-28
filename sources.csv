@@ -1,0 +1,33 @@
+﻿path,author,origin,method,license,bytes,sha256
+.gitattributes,wsd465,本题自制，AI 辅助,按本题实际要求编写的委托、说明、评分或配置,SOURCES.md · 训练、评测、改写及加工,8,705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da
+brief.md,wsd465,本题自制，AI 辅助,按本题实际要求编写的委托、说明、评分或配置,SOURCES.md · 训练、评测、改写及加工,2170,96e78731f6c46a4bc8cdae5e3f7f09b0d4c553b52e9ebea18553c7061df2f48e
+comparison.md,wsd465,本题自制，AI 辅助,按本题实际要求编写的委托、说明、评分或配置,SOURCES.md · 训练、评测、改写及加工,2215,aa79156a37c0bc85e3a1f1f70691cb6508a2eed36c2469f213737e2e365cce78
+evidence/feature-1366.png,wsd465,本题自制，AI 辅助,Chrome 运行本题的真实截图,SOURCES.md · 训练、评测、改写及加工,25919,afe91fe7fa0fedfa2dc6ad0a1a30a0985e51b1fb55deb26c2dd6ca0908ece2b9
+evidence/feature-390.png,wsd465,本题自制，AI 辅助,Chrome 运行本题的真实截图,SOURCES.md · 训练、评测、改写及加工,19841,81c949a91bf039e8aa3d6d9e597f02522b31a22bfb3c03ce22c07ed059a00f05
+evidence/gallery-1366.png,wsd465,本题自制，AI 辅助,Chrome 运行本题的真实截图,SOURCES.md · 训练、评测、改写及加工,1580029,34263fc7058993051088803564f21f068cea7dad748a395945d8b4daf4dd74f4
+evidence/gallery-390.png,wsd465,本题自制，AI 辅助,Chrome 运行本题的真实截图,SOURCES.md · 训练、评测、改写及加工,555834,635a3e19302ee65ee062f229d26e07128a15b11336f76a942e4d54db81cda5ec
+evidence/results.json,wsd465,本题自制，AI 辅助,本题实测、评分表或证据说明,SOURCES.md · 训练、评测、改写及加工,17976,d4729233894c88743959ae45714ec385228e5b235ae0827ea18f0b850105927c
+evidence/run.log,wsd465,本题自制，AI 辅助,本题实测、评分表或证据说明,SOURCES.md · 训练、评测、改写及加工,350,cf4d8a87923847cc2115f032d5170fbba7a15622c4d373efdf657f59f35a5fe5
+evidence/zoom-1366.png,wsd465,本题自制，AI 辅助,Chrome 运行本题的真实截图,SOURCES.md · 训练、评测、改写及加工,1533245,26c8102d2f860ff6f4197fb489f889f98b5cdc2edf34f91c154c9c7c80df1f24
+evidence/zoom-390.png,wsd465,本题自制，AI 辅助,Chrome 运行本题的真实截图,SOURCES.md · 训练、评测、改写及加工,520702,e45e36d26b21c4b50516621d4799d681cb3958defd0bb193518eafc89c54611b
+input/api.json,wsd465,本题自制，AI 辅助,本题原始输入、合成样本或起始环境,SOURCES.md · 训练、评测、改写及加工,389,8be7e3b33f7f2bab5eaf724f3fb882072df19c8b3d2c1f920ee84c02df2ce5c5
+input/catalog.json,wsd465,本题自制，AI 辅助,本题原始输入、合成样本或起始环境,SOURCES.md · 训练、评测、改写及加工,1771,89413e8b8f86c588e2c7860fc46c650d9bb451879de2a3aff7de0e0225481e09
+input/design.svg,wsd465,本题自制，AI 辅助,自制矢量几何图形与文字排版,SOURCES.md · 训练、评测、改写及加工,49729,8d6db14be68ea0eff60de4a7b66ac3fddd6c79c36ac87c59ae31e08a45efff81
+input/events.json,wsd465,本题自制，AI 辅助,本题原始输入、合成样本或起始环境,SOURCES.md · 训练、评测、改写及加工,283,e87c4ce00218d09834b8d8c5b3bb42635821a68b9733aba97caaa9ba44c75cdc
+input/images/L01.svg,wsd465,本题自制，AI 辅助,自制矢量几何图形与文字排版,SOURCES.md · 训练、评测、改写及加工,17881,1235b36520faf8a4b3f044cd7d8fd4669fed3f1df7b40a46e05f6c24847941fb
+input/images/L02.svg,wsd465,本题自制，AI 辅助,自制矢量几何图形与文字排版,SOURCES.md · 训练、评测、改写及加工,18245,516a3473e1ed1b864fb9e393ed41ee3cfa9dd4f0568b4e9687f80c501eeddde0
+input/images/L03.svg,wsd465,本题自制，AI 辅助,自制矢量几何图形与文字排版,SOURCES.md · 训练、评测、改写及加工,18763,063c400d1ecad33d8cba24e6610f432af7abc76c74f6085a3b608394e6159f23
+input/images/L04.svg,wsd465,本题自制，AI 辅助,自制矢量几何图形与文字排版,SOURCES.md · 训练、评测、改写及加工,17356,e2397ca3b4573283c8da8d4b1e97fac361b971b9380a4c4c6d374b291c9afe2f
+input/images/L05.svg,wsd465,本题自制，AI 辅助,自制矢量几何图形与文字排版,SOURCES.md · 训练、评测、改写及加工,18246,ec81b57c0541687d6eb7eaab28e68dc89ddede5009bf7558861e66b5662110e9
+input/images/L06.svg,wsd465,本题自制，AI 辅助,自制矢量几何图形与文字排版,SOURCES.md · 训练、评测、改写及加工,18757,ddb37d86fcc1f32011aa914d81b71f6f1e4e36d0882ad84fdfe492fdcd18a176
+input/README.md,wsd465,本题自制，AI 辅助,本题原始输入、合成样本或起始环境,SOURCES.md · 训练、评测、改写及加工,1305,a6d5b1368c414c6d6b0e1ad12fe45c83f2b847529bb2660650a52324456326ab
+input/routes.svg,wsd465,本题自制，AI 辅助,自制矢量几何图形与文字排版,SOURCES.md · 训练、评测、改写及加工,1379,8c62bdd37c0d5aa6d80532ab465ae9d03d7f786f305e882391eaa5029cdec05b
+README.md,wsd465,本题自制，AI 辅助,按本题实际要求编写的委托、说明、评分或配置,SOURCES.md · 训练、评测、改写及加工,2710,43ec0d2baf8775efcf95f82a1e286fc98180fd3c57b70268119a469c4cb92c92
+reference/app.js,wsd465,本题自制，AI 辅助,自制浏览器交互、页面与渲染代码,SOURCES.md · 训练、评测、改写及加工,8859,77f711a3362e43517806ba13a3db1793a55f1dec88fc307cf855700437d0b30f
+reference/index.html,wsd465,本题自制，AI 辅助,自制浏览器交互、页面与渲染代码,SOURCES.md · 训练、评测、改写及加工,2409,632fe79d780891f797a9c1aa12422cd1b5c679419896aa0a28d9b7c8f36a862b
+reference/style.css,wsd465,本题自制，AI 辅助,自制浏览器交互、页面与渲染代码,SOURCES.md · 训练、评测、改写及加工,5538,f299a0666c572eed6835f1c749a89e927469acce384dc596765caeb5834d449a
+rubric.csv,wsd465,本题自制，AI 辅助,按本题实际要求编写的委托、说明、评分或配置,SOURCES.md · 训练、评测、改写及加工,4783,797aa868ecbc91a7ca6b7c15c2bb48f8aa5f1beca4f5f2016c0c2e9aa01abab4
+SOURCES.md,wsd465,本题自制，AI 辅助,按本题实际要求编写的委托、说明、评分或配置,SOURCES.md · 训练、评测、改写及加工,1424,83ece702ae66fe2339099e00464b0988cb86eff0ee1ca763b26cbeab84fa99e3
+tests/expected.json,wsd465,本题自制，AI 辅助,独立判据、操作重放或自动化测试,SOURCES.md · 训练、评测、改写及加工,550,f5ea931f2023d0ff899d8cff23cdb116131416c3cabe5e5f47483b5221c227db
+tests/replay.html,wsd465,本题自制，AI 辅助,独立判据、操作重放或自动化测试,SOURCES.md · 训练、评测、改写及加工,3507,fa259dbe5537fbffa40babd5070e100314a95db96695e79d701be88ae4394db9
+tests/verify.cjs,wsd465,本题自制，AI 辅助,独立判据、操作重放或自动化测试,SOURCES.md · 训练、评测、改写及加工,5638,146aae53118f604c162d752d00c6b6e28870db1b96870b8258ea61b199ba2f8b
